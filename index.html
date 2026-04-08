@@ -96,18 +96,6 @@
       opacity: 0.35;
     }
 
-    /* Scroll progress bar */
-    #progress-bar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 2px;
-      background: var(--rose-rich);
-      z-index: 1000;
-      width: 0%;
-      transition: width 0.1s linear;
-    }
-
     /* ── NAV ────────────────────────────────────────── */
     .nav {
       position: fixed;
@@ -1071,9 +1059,6 @@
 </head>
 <body>
 
-  <!-- Scroll Progress -->
-  <div id="progress-bar" role="progressbar" aria-hidden="true"></div>
-
   <!-- Mobile Menu -->
   <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation">
     <button class="mobile-menu-close" id="menuClose" aria-label="Close menu">&times;</button>
@@ -1373,13 +1358,9 @@
     (function () {
       // Nav scroll effect
       var nav = document.getElementById('mainNav');
-      var progressBar = document.getElementById('progress-bar');
 
       function onScroll() {
         nav.classList.toggle('scrolled', window.scrollY > 60);
-        var docH = document.documentElement.scrollHeight - window.innerHeight;
-        var pct = docH > 0 ? (window.scrollY / docH) * 100 : 0;
-        progressBar.style.width = pct + '%';
       }
       window.addEventListener('scroll', onScroll, { passive: true });
 
