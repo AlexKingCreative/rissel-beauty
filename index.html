@@ -320,33 +320,16 @@
     .hero-img-main {
       position: absolute;
       inset: 0;
-      background: linear-gradient(135deg, var(--blush) 0%, var(--rose-light) 60%, var(--champagne) 100%);
       border-radius: 4px;
       overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
 
     .hero-img-main img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: top center;
       border-radius: 4px;
-    }
-
-    .hero-img-placeholder {
-      text-align: center;
-      opacity: 0.4;
-    }
-    .hero-img-placeholder span {
-      display: block;
-      font-size: 0.72rem;
-      font-weight: 500;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--rose-deep);
-      margin-top: 0.5rem;
     }
 
     /* Floating badge */
@@ -667,29 +650,13 @@
       position: relative;
       overflow: hidden;
       min-height: 60vh;
-      background: linear-gradient(160deg, var(--blush) 0%, var(--rose-light) 70%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
 
     .about-img-wrap img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-    }
-
-    .about-img-placeholder {
-      text-align: center;
-      opacity: 0.35;
-    }
-    .about-img-placeholder p {
-      font-size: 0.72rem;
-      font-weight: 500;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--rose-deep);
-      margin-top: 0.5rem;
+      object-position: top center;
     }
 
     .about-content {
@@ -1102,11 +1069,7 @@
 
     <div class="hero-visual fade-in fade-delay-2">
       <div class="hero-img-main">
-        <!-- Replace with: <img src="/images/hero.jpg" alt="Rissel - hair extension specialist" width="800" height="1000" /> -->
-        <div class="hero-img-placeholder">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:var(--rose-deep);opacity:0.4;"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-          <span>Your photo here</span>
-        </div>
+        <img src="/images/hero.jpg" alt="Rissel Soliz, Georgetown hair extension specialist, holding hair wefts in salon chair" width="1200" height="1200" />
       </div>
       <div class="hero-badge">
         <div class="hero-badge-label">Certified in</div>
@@ -1222,11 +1185,7 @@
   <section class="about-section" id="about" aria-labelledby="about-heading">
     <div class="about-inner">
       <div class="about-img-wrap">
-        <!-- Replace with: <img src="/images/rissel-about.jpg" alt="Rissel Soliz, hair extension specialist in Georgetown DC" width="800" height="1000" loading="lazy" /> -->
-        <div class="about-img-placeholder">
-          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:var(--rose-deep);"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-          <p>Your photo here</p>
-        </div>
+        <img src="/images/about.jpg" alt="Rissel Soliz, Georgetown hair extension specialist" width="1200" height="1200" loading="lazy" />
       </div>
 
       <div class="about-content">
@@ -1284,24 +1243,23 @@
     </div>
 
     <div class="gallery-grid fade-in">
-      <!-- Replace gallery-item-inner with <img> tags once photos are ready -->
       <div class="gallery-item">
-        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+        <img src="/images/gallery-1.jpg" alt="Before and after blonde hair extensions with dramatic volume and curls" width="900" height="1200" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
       </div>
       <div class="gallery-item">
-        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+        <img src="/images/gallery-2.jpg" alt="Before and after dark hair extensions with added length and waves" width="900" height="1200" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
       </div>
       <div class="gallery-item">
-        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+        <img src="/images/gallery-3.jpg" alt="Before and after blonde hair extensions with full volume transformation" width="900" height="1200" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
       </div>
       <div class="gallery-item">
-        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+        <img src="/images/gallery-4.jpg" alt="Side profile before and after blonde hair extensions" width="900" height="1200" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
       </div>
       <div class="gallery-item">
-        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+        <img src="/images/gallery-5.jpg" alt="Before and after brown wavy hair extensions with added length" width="900" height="1200" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
       </div>
       <div class="gallery-item">
-        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+        <img src="/images/gallery-6.jpg" alt="Before and after dark brown hair extensions transformation" width="900" height="1200" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
       </div>
     </div>
   </section>
