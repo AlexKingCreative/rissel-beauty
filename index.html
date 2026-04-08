@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K-Tip &amp; Weft Hair Extensions in Georgetown DC | Rissel</title>
+  <meta name="description" content="Rissel Soliz is Georgetown's go-to hair extension specialist. Seamless K-tip and hand-tied weft installs at 1629 Wisconsin Ave, Washington DC. Book your consultation today." />
+  <link rel="canonical" href="https://risselbeauty.com/" />
+  <link rel="icon" href="/favicon.ico" />
+
+  <meta property="og:title" content="Hair Extensions Georgetown DC | Rissel" />
+  <meta property="og:description" content="Georgetown's go-to for seamless K-tip and weft hair extensions. Classic. Refined. Exclusively yours." />
+  <meta property="og:url" content="https://risselbeauty.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://risselbeauty.com/og-image.jpg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Rissel",
+    "description": "Georgetown DC hair extension specialist. K-tip and hand-tied weft installations by certified stylist Rissel Soliz.",
+    "url": "https://risselbeauty.com",
+    "telephone": "+15712760639",
+    "email": "risselbeautyg@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1629 Wisconsin Ave",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "postalCode": "20007",
+      "addressCountry": "US"
+    },
+    "priceRange": "$$$",
+    "sameAs": [
+      "https://www.instagram.com/Rissels_beautyg",
+      "https://www.facebook.com/share/1AVreZkk71/?mibextid=wwXIfr"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,900;1,6..96,400;1,6..96,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── RESET ──────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    /* ── TOKENS ─────────────────────────────────────── */
+    :root {
+      --bg:            #FDFAF8;
+      --bg-rose:       #FBF0F5;
+      --champagne:     #F5EDE4;
+      --blush:         #F0D6E4;
+      --rose-deep:     #6A2341;
+      --rose-rich:     #B04070;
+      --rose-light:    #E8A5BE;
+      --gold:          #C8976A;
+      --text:          #1A0810;
+      --text-muted:    #876070;
+      --border:        rgba(106, 35, 65, 0.10);
+
+      --space-xs: 0.5rem;
+      --space-sm: 1rem;
+      --space-md: 2rem;
+      --space-lg: 4rem;
+      --space-xl: 8rem;
+
+      --font-display: 'Bodoni Moda', Georgia, serif;
+      --font-body:    'Plus Jakarta Sans', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* Grain overlay */
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.35;
+    }
+
+    /* Scroll progress bar */
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      background: var(--rose-rich);
+      z-index: 1000;
+      width: 0%;
+      transition: width 0.1s linear;
+    }
+
+    /* ── NAV ────────────────────────────────────────── */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding: 1.6rem var(--space-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background 0.4s ease, border-color 0.4s ease, padding 0.3s ease;
+      border-bottom: 1px solid transparent;
+    }
+
+    .nav.scrolled {
+      background: rgba(253, 250, 248, 0.94);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-color: var(--border);
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+
+    .nav-logo {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 900;
+      letter-spacing: 0.18em;
+      color: var(--rose-deep);
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: var(--space-md);
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+      opacity: 0.6;
+      transition: opacity 0.2s, color 0.2s;
+    }
+
+    .nav-links a:hover { opacity: 1; color: var(--rose-rich); }
+
+    .nav-links .nav-book {
+      background: var(--rose-deep);
+      color: white;
+      opacity: 1;
+      padding: 0.65rem 1.4rem;
+      border-radius: 2px;
+      transition: background 0.2s;
+    }
+    .nav-links .nav-book:hover { background: var(--rose-rich); color: white; }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 0.4rem;
+      background: none;
+      border: none;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--rose-deep);
+      transition: all 0.3s;
+      border-radius: 1px;
+    }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--bg);
+      z-index: 99;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2.5rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--rose-deep);
+      text-decoration: none;
+      letter-spacing: 0.05em;
+      transition: color 0.2s;
+    }
+    .mobile-menu a:hover { color: var(--rose-rich); }
+    .mobile-menu-close {
+      position: absolute;
+      top: 2rem;
+      right: 2rem;
+      background: none;
+      border: none;
+      font-size: 2rem;
+      color: var(--rose-deep);
+      cursor: pointer;
+      font-family: var(--font-display);
+    }
+
+    /* ── HERO ───────────────────────────────────────── */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: var(--space-lg);
+      padding: 9rem var(--space-md) var(--space-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-content { position: relative; z-index: 2; }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--rose-rich);
+    }
+    .hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 2.5rem;
+      height: 1px;
+      background: var(--rose-rich);
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(3.2rem, 6vw, 6.5rem);
+      font-weight: 900;
+      line-height: 1.0;
+      color: var(--rose-deep);
+      margin-bottom: 1.75rem;
+      letter-spacing: -0.01em;
+    }
+    .hero h1 em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--rose-rich);
+    }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: var(--text-muted);
+      max-width: 44ch;
+      margin-bottom: 2rem;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--rose-deep);
+      color: white;
+      padding: 1rem 2.2rem;
+      font-family: var(--font-body);
+      font-size: 0.77rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: background 0.25s, transform 0.2s;
+      white-space: nowrap;
+    }
+    .btn-primary:hover { background: var(--rose-rich); transform: translateY(-1px); }
+
+    .btn-secondary {
+      display: inline-block;
+      background: transparent;
+      color: var(--rose-deep);
+      padding: 1rem 2.2rem;
+      font-family: var(--font-body);
+      font-size: 0.77rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 1px solid var(--rose-deep);
+      border-radius: 2px;
+      transition: background 0.25s, color 0.25s;
+      white-space: nowrap;
+    }
+    .btn-secondary:hover { background: var(--rose-deep); color: white; }
+
+    /* Hero visual */
+    .hero-visual {
+      position: relative;
+      height: 72vh;
+      min-height: 520px;
+    }
+
+    .hero-img-main {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, var(--blush) 0%, var(--rose-light) 60%, var(--champagne) 100%);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-img-main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    .hero-img-placeholder {
+      text-align: center;
+      opacity: 0.4;
+    }
+    .hero-img-placeholder span {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--rose-deep);
+      margin-top: 0.5rem;
+    }
+
+    /* Floating badge */
+    .hero-badge {
+      position: absolute;
+      bottom: 2rem;
+      left: -1.5rem;
+      background: white;
+      padding: 1.2rem 1.6rem;
+      border-radius: 4px;
+      box-shadow: 0 12px 50px rgba(26, 8, 16, 0.14);
+      z-index: 3;
+    }
+    .hero-badge-label {
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.25rem;
+    }
+    .hero-badge-value {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--rose-deep);
+      line-height: 1;
+    }
+
+    /* Second floating badge */
+    .hero-badge-2 {
+      position: absolute;
+      top: 2rem;
+      right: -1.5rem;
+      background: var(--rose-deep);
+      padding: 1rem 1.4rem;
+      border-radius: 4px;
+      box-shadow: 0 8px 30px rgba(106, 35, 65, 0.3);
+      z-index: 3;
+      text-align: center;
+    }
+    .hero-badge-2 span {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--rose-light);
+    }
+    .hero-badge-2 strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: white;
+      margin-top: 0.2rem;
+    }
+
+    /* Decorative background text */
+    .hero::before {
+      content: 'RISSEL';
+      position: absolute;
+      bottom: -2rem;
+      right: -1rem;
+      font-family: var(--font-display);
+      font-size: clamp(8rem, 16vw, 18rem);
+      font-weight: 900;
+      color: var(--blush);
+      letter-spacing: 0.1em;
+      opacity: 0.4;
+      pointer-events: none;
+      line-height: 1;
+    }
+
+    /* ── TRUST BAR ──────────────────────────────────── */
+    .trust-bar {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 0;
+      background: var(--champagne);
+      overflow: hidden;
+    }
+
+    .trust-track {
+      display: flex;
+      gap: 4rem;
+      animation: marquee 35s linear infinite;
+      white-space: nowrap;
+      width: max-content;
+    }
+
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--rose-deep);
+      flex-shrink: 0;
+    }
+
+    .trust-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    /* ── SECTION DEFAULTS ───────────────────────────── */
+    section { padding: var(--space-xl) var(--space-md); }
+
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: 1.5rem;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--rose-rich);
+    }
+    .section-label::after {
+      content: '';
+      display: block;
+      width: 3rem;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--rose-deep);
+      margin-bottom: 1.25rem;
+    }
+    .section-heading em {
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .section-body {
+      font-size: 1rem;
+      color: var(--text-muted);
+      max-width: 55ch;
+      line-height: 1.8;
+      margin-bottom: var(--space-md);
+    }
+
+    /* ── SERVICES ───────────────────────────────────── */
+    .services { background: var(--bg); }
+
+    .services-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-lg);
+      align-items: end;
+      margin-bottom: var(--space-lg);
+    }
+    .services-intro-right {
+      padding-bottom: 0.5rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .service-card {
+      background: var(--bg-rose);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 3rem 2rem 2rem;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.35s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.35s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 60px rgba(106, 35, 65, 0.12);
+    }
+
+    .service-number {
+      font-family: var(--font-display);
+      font-size: 5.5rem;
+      font-weight: 900;
+      color: var(--blush);
+      line-height: 1;
+      position: absolute;
+      top: 0.75rem;
+      right: 1.25rem;
+      pointer-events: none;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--rose-deep);
+      margin-bottom: 1rem;
+      position: relative;
+      z-index: 1;
+      line-height: 1.1;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.75;
+      position: relative;
+      z-index: 1;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .service-tag {
+      display: inline-block;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 0.3rem 0.85rem;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--rose-rich);
+    }
+
+    /* ── PROCESS ────────────────────────────────────── */
+    .process { background: var(--champagne); }
+
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      margin-top: var(--space-lg);
+      position: relative;
+    }
+
+    /* Connecting line */
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 2.75rem;
+      left: 3rem;
+      right: 3rem;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .process-step { text-align: center; padding: 0 1rem; }
+
+    .process-num {
+      font-family: var(--font-display);
+      font-size: 3.5rem;
+      font-weight: 900;
+      color: white;
+      line-height: 1;
+      margin-bottom: 1.25rem;
+      width: 5rem;
+      height: 5rem;
+      border-radius: 50%;
+      background: var(--rose-deep);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: 1.4rem;
+      letter-spacing: 0.05em;
+      position: relative;
+      z-index: 1;
+    }
+
+    .process-step h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--rose-deep);
+      margin-bottom: 0.75rem;
+    }
+
+    .process-step p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* ── ABOUT ──────────────────────────────────────── */
+    .about-section { padding: 0; background: var(--bg); }
+
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      min-height: 70vh;
+      align-items: stretch;
+    }
+
+    .about-img-wrap {
+      position: relative;
+      overflow: hidden;
+      min-height: 60vh;
+      background: linear-gradient(160deg, var(--blush) 0%, var(--rose-light) 70%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-img-placeholder {
+      text-align: center;
+      opacity: 0.35;
+    }
+    .about-img-placeholder p {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--rose-deep);
+      margin-top: 0.5rem;
+    }
+
+    .about-content {
+      padding: var(--space-xl) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .about-content .section-heading { margin-bottom: 1.75rem; }
+
+    .about-content p {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.85;
+      margin-bottom: 1rem;
+      max-width: 50ch;
+    }
+
+    .about-certs {
+      display: flex;
+      gap: 0.75rem;
+      margin-top: var(--space-md);
+      flex-wrap: wrap;
+    }
+
+    .cert-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1.1rem;
+      background: var(--bg-rose);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--rose-deep);
+    }
+    .cert-badge::before {
+      content: '';
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    /* ── TESTIMONIALS ───────────────────────────────── */
+    .testimonials {
+      background: var(--rose-deep);
+      color: white;
+    }
+
+    .testimonials .section-label { color: var(--rose-light); }
+    .testimonials .section-label::after { background: rgba(255,255,255,0.15); }
+    .testimonials .section-heading { color: white; }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: var(--space-lg);
+    }
+
+    .testimonial-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 4px;
+      padding: 2.5rem 2rem;
+      position: relative;
+      transition: background 0.3s;
+    }
+    .testimonial-card:hover { background: rgba(255,255,255,0.10); }
+
+    .testimonial-big-quote {
+      font-family: var(--font-display);
+      font-size: 5rem;
+      font-weight: 900;
+      color: var(--rose-light);
+      line-height: 0.6;
+      display: block;
+      margin-bottom: 1.75rem;
+      opacity: 0.6;
+    }
+
+    .testimonial-card p {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: rgba(255, 255, 255, 0.82);
+      margin-bottom: 1.75rem;
+      font-style: italic;
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--rose-light);
+    }
+    .testimonial-author::before {
+      content: '';
+      display: block;
+      width: 1.5rem;
+      height: 1px;
+      background: var(--rose-light);
+    }
+
+    /* ── GALLERY ────────────────────────────────────── */
+    .gallery { background: var(--bg); }
+
+    .gallery-header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: end;
+      margin-bottom: var(--space-lg);
+      gap: var(--space-md);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+    }
+
+    .gallery-item {
+      aspect-ratio: 3/4;
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+      transition: transform 0.35s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .gallery-item:hover { transform: scale(1.02); }
+
+    .gallery-item-inner {
+      width: 100%;
+      height: 100%;
+      background: var(--blush);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .gallery-item:nth-child(2) .gallery-item-inner { background: var(--bg-rose); }
+    .gallery-item:nth-child(3) .gallery-item-inner { background: var(--champagne); }
+    .gallery-item:nth-child(4) .gallery-item-inner { background: linear-gradient(135deg, var(--champagne), var(--blush)); }
+    .gallery-item:nth-child(5) .gallery-item-inner { background: linear-gradient(160deg, var(--bg-rose), var(--rose-light)); }
+    .gallery-item:nth-child(6) .gallery-item-inner { background: var(--blush); }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .gallery-placeholder-text {
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--rose-rich);
+      opacity: 0.4;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* ── CTA SECTION ────────────────────────────────── */
+    .cta-section {
+      background: var(--bg-rose);
+      text-align: center;
+      padding: var(--space-xl) var(--space-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-section::before {
+      content: 'BOOK';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: var(--font-display);
+      font-size: clamp(6rem, 22vw, 20rem);
+      font-weight: 900;
+      color: var(--blush);
+      letter-spacing: 0.1em;
+      white-space: nowrap;
+      opacity: 0.6;
+      pointer-events: none;
+      line-height: 1;
+    }
+
+    .cta-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta-section .section-label {
+      justify-content: center;
+    }
+    .cta-section .section-label::after { display: none; }
+    .cta-section .section-label::before {
+      content: '';
+      display: block;
+      width: 2.5rem;
+      height: 1px;
+      background: var(--rose-rich);
+    }
+
+    .cta-section .section-heading { text-align: center; }
+    .cta-section .section-body { margin: 0 auto var(--space-md); }
+
+    .cta-ctas {
+      display: flex;
+      gap: var(--space-sm);
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .cta-address {
+      margin-top: var(--space-md);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+
+    /* ── FOOTER ─────────────────────────────────────── */
+    footer {
+      background: var(--text);
+      color: white;
+      padding: var(--space-lg) var(--space-md) var(--space-md);
+    }
+
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: var(--space-lg);
+      padding-bottom: var(--space-lg);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: var(--space-md);
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      font-weight: 900;
+      letter-spacing: 0.15em;
+      color: var(--blush);
+      line-height: 1;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-tagline {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.45);
+      line-height: 1.65;
+      max-width: 32ch;
+    }
+
+    .footer-col h4 {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--rose-light);
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-col a {
+      display: block;
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.55);
+      text-decoration: none;
+      margin-bottom: 0.7rem;
+      transition: color 0.2s;
+    }
+    .footer-col a:hover { color: white; }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.3);
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    /* ── ANIMATIONS ─────────────────────────────────── */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.75s ease, transform 0.75s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .fade-delay-1 { transition-delay: 0.1s; }
+    .fade-delay-2 { transition-delay: 0.2s; }
+    .fade-delay-3 { transition-delay: 0.3s; }
+    .fade-delay-4 { transition-delay: 0.4s; }
+
+    /* ── RESPONSIVE ─────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .services-intro { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+      .process-steps { grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+      .process-steps::before { display: none; }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --space-lg: 3rem;
+        --space-xl: 5rem;
+      }
+
+      .nav { padding: 1.2rem var(--space-sm); }
+      .nav-links { display: none; }
+      .nav-toggle { display: flex; }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 7rem var(--space-sm) var(--space-lg);
+        min-height: auto;
+        gap: var(--space-md);
+      }
+      .hero::before { display: none; }
+      .hero-visual { height: 55vw; min-height: 260px; }
+      .hero-badge { left: 0; bottom: 1.5rem; }
+      .hero-badge-2 { right: 0; top: 1.5rem; }
+
+      .services-grid { grid-template-columns: 1fr; }
+      .services-intro { grid-template-columns: 1fr; gap: 0; }
+
+      .process-steps { grid-template-columns: 1fr 1fr; }
+
+      .about-inner { grid-template-columns: 1fr; }
+      .about-img-wrap { min-height: 55vw; }
+      .about-content { padding: var(--space-lg) var(--space-sm); }
+
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+
+      .gallery-header { grid-template-columns: 1fr; }
+
+      .footer-inner { grid-template-columns: 1fr; gap: var(--space-md); }
+      .footer-bottom { flex-direction: column; gap: var(--space-sm); text-align: center; }
+
+      section { padding: var(--space-lg) var(--space-sm); }
+      .trust-bar { padding: 1rem 0; }
+    }
+
+    @media (max-width: 480px) {
+      .process-steps { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .hero-ctas { flex-direction: column; }
+      .btn-primary, .btn-secondary { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div id="progress-bar" role="progressbar" aria-hidden="true"></div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation">
+    <button class="mobile-menu-close" id="menuClose" aria-label="Close menu">&times;</button>
+    <a href="#services" class="menu-link">Services</a>
+    <a href="#about" class="menu-link">About</a>
+    <a href="#testimonials" class="menu-link">Reviews</a>
+    <a href="#gallery" class="menu-link">Gallery</a>
+    <a href="#book" class="menu-link">Book Now</a>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="mainNav" aria-label="Main navigation">
+    <a href="#" class="nav-logo" aria-label="Rissel home">Rissel</a>
+    <ul class="nav-links" role="list">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#book" class="nav-book">Book Now</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────── -->
+  <section class="hero" id="home" aria-labelledby="hero-heading">
+    <div class="hero-content">
+      <div class="hero-eyebrow fade-in">Georgetown, Washington DC</div>
+      <h1 id="hero-heading" class="fade-in fade-delay-1">
+        Extensions That<br><em>Move Like Yours.</em>
+      </h1>
+      <p class="hero-sub fade-in fade-delay-2">
+        K-tip and hand-tied weft installations for women who want hair that looks effortlessly, undeniably theirs. Georgetown suite. Certified installs.
+      </p>
+      <div class="hero-ctas fade-in fade-delay-3">
+        <a href="tel:+15712760639" class="btn-primary">Book a Consultation</a>
+        <a href="#services" class="btn-secondary">View Services</a>
+      </div>
+    </div>
+
+    <div class="hero-visual fade-in fade-delay-2">
+      <div class="hero-img-main">
+        <!-- Replace with: <img src="/images/hero.jpg" alt="Rissel - hair extension specialist" width="800" height="1000" /> -->
+        <div class="hero-img-placeholder">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:var(--rose-deep);opacity:0.4;"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span>Your photo here</span>
+        </div>
+      </div>
+      <div class="hero-badge">
+        <div class="hero-badge-label">Certified in</div>
+        <div class="hero-badge-value">K-Tips &amp; Wefts</div>
+      </div>
+      <div class="hero-badge-2">
+        <span>Based in</span>
+        <strong>Georgetown</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TRUST BAR ───────────────────────────────── -->
+  <div class="trust-bar" aria-hidden="true">
+    <div class="trust-track">
+      <span class="trust-item"><span class="trust-dot"></span>K-Tip Certified</span>
+      <span class="trust-item"><span class="trust-dot"></span>Hand-Tied Weft Certified</span>
+      <span class="trust-item"><span class="trust-dot"></span>Georgetown, Washington DC</span>
+      <span class="trust-item"><span class="trust-dot"></span>Professional Photoshoots</span>
+      <span class="trust-item"><span class="trust-dot"></span>Individual Stylist</span>
+      <span class="trust-item"><span class="trust-dot"></span>@Rissels_beautyg</span>
+      <span class="trust-item"><span class="trust-dot"></span>Classic. Refined. Exclusive.</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="trust-item"><span class="trust-dot"></span>K-Tip Certified</span>
+      <span class="trust-item"><span class="trust-dot"></span>Hand-Tied Weft Certified</span>
+      <span class="trust-item"><span class="trust-dot"></span>Georgetown, Washington DC</span>
+      <span class="trust-item"><span class="trust-dot"></span>Professional Photoshoots</span>
+      <span class="trust-item"><span class="trust-dot"></span>Individual Stylist</span>
+      <span class="trust-item"><span class="trust-dot"></span>@Rissels_beautyg</span>
+      <span class="trust-item"><span class="trust-dot"></span>Classic. Refined. Exclusive.</span>
+    </div>
+  </div>
+
+  <!-- ── SERVICES ────────────────────────────────── -->
+  <section class="services" id="services" aria-labelledby="services-heading">
+    <div class="services-intro">
+      <div>
+        <div class="section-label">Services</div>
+        <h2 class="section-heading fade-in" id="services-heading">The Art of<br><em>Seamless Extensions</em></h2>
+      </div>
+      <div class="services-intro-right fade-in">
+        <p class="section-body" style="margin-bottom:0;">Every installation is tailored to your natural texture, lifestyle, and vision. Rissel specializes in two certified methods that deliver the most natural, long-lasting results available.</p>
+      </div>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-number" aria-hidden="true">01</div>
+        <h3>K-Tip Extensions</h3>
+        <p>Individual strands bonded with a keratin tip for the most natural movement and versatility. Ideal for adding volume, length, or both - results that last 3 to 4 months with proper care.</p>
+        <div class="service-tags">
+          <span class="service-tag">3-4 Month Wear</span>
+          <span class="service-tag">Volume + Length</span>
+          <span class="service-tag">Certified Method</span>
+        </div>
+      </div>
+
+      <div class="service-card fade-in fade-delay-1">
+        <div class="service-number" aria-hidden="true">02</div>
+        <h3>Hand-Tied Wefts</h3>
+        <p>Rows of hair wefted by hand and sewn flat against the scalp for the flattest, most comfortable install. Perfect for fine hair or a full, thick transformation from root to tip.</p>
+        <div class="service-tags">
+          <span class="service-tag">Full Volume</span>
+          <span class="service-tag">Flat Install</span>
+          <span class="service-tag">Certified Method</span>
+        </div>
+      </div>
+
+      <div class="service-card fade-in fade-delay-2">
+        <div class="service-number" aria-hidden="true">03</div>
+        <h3>Consultation</h3>
+        <p>Not sure which method is right for you? Book a one-on-one to assess your hair, discuss your goals, and create a custom plan before any extensions are placed. No pressure.</p>
+        <div class="service-tags">
+          <span class="service-tag">Personalized</span>
+          <span class="service-tag">No Commitment</span>
+          <span class="service-tag">Ask Anything</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROCESS ─────────────────────────────────── -->
+  <section class="process" id="process" aria-labelledby="process-heading">
+    <div class="section-label">The Process</div>
+    <h2 class="section-heading fade-in" id="process-heading">Your <em>Rissel Experience</em></h2>
+    <p class="section-body fade-in">From first contact to final reveal, every step is designed to feel easy, personal, and worth it.</p>
+
+    <div class="process-steps">
+      <div class="process-step fade-in">
+        <div class="process-num" aria-hidden="true">01</div>
+        <h3>We Connect</h3>
+        <p>Book your consultation by phone or online. We discuss your hair goals, lifestyle, and which method will give you exactly what you are looking for.</p>
+      </div>
+      <div class="process-step fade-in fade-delay-1">
+        <div class="process-num" aria-hidden="true">02</div>
+        <h3>We Design</h3>
+        <p>Hair is sourced and color-matched to your natural tone. Every detail is planned before install day so the result looks like yours - just elevated.</p>
+      </div>
+      <div class="process-step fade-in fade-delay-2">
+        <div class="process-num" aria-hidden="true">03</div>
+        <h3>We Transform</h3>
+        <p>Your extensions are installed with precision and care at our Georgetown suite. You leave with hair that moves, blends, and feels completely natural.</p>
+      </div>
+      <div class="process-step fade-in fade-delay-3">
+        <div class="process-num" aria-hidden="true">04</div>
+        <h3>We Maintain</h3>
+        <p>Regular move-up appointments keep your extensions flawless and your natural hair healthy. Rissel is your long-term partner in great hair.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ───────────────────────────────────── -->
+  <section class="about-section" id="about" aria-labelledby="about-heading">
+    <div class="about-inner">
+      <div class="about-img-wrap">
+        <!-- Replace with: <img src="/images/rissel-about.jpg" alt="Rissel Soliz, hair extension specialist in Georgetown DC" width="800" height="1000" loading="lazy" /> -->
+        <div class="about-img-placeholder">
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:var(--rose-deep);"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <p>Your photo here</p>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="section-label fade-in">About Rissel</div>
+        <h2 class="section-heading fade-in" id="about-heading">
+          Professional.<br><em>Knowledgeable.<br>Good Vibes Only.</em>
+        </h2>
+        <p class="fade-in">Based in Georgetown, Washington DC, Rissel Soliz is a certified hair extension specialist known for her warm, outgoing approach and flawless results. Clients consistently describe her as easy to talk to, genuinely invested, and deeply professional.</p>
+        <p class="fade-in fade-delay-1">Certified in both K-tip and hand-tied weft methods, Rissel brings technical expertise and an eye for detail to every install. Whether you are brand new to extensions or a seasoned wearer, you are in the right hands.</p>
+        <div class="about-certs fade-in fade-delay-2">
+          <div class="cert-badge">K-Tip Certified</div>
+          <div class="cert-badge">Weft Certified</div>
+          <div class="cert-badge">Georgetown, DC</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ────────────────────────────── -->
+  <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="section-label">Client Love</div>
+    <h2 class="section-heading fade-in" id="testimonials-heading">What They Are <em>Saying</em></h2>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-in">
+        <span class="testimonial-big-quote" aria-hidden="true">"</span>
+        <p>The most natural-looking K-tips I have ever had. My regular hair stylist did not believe they were extensions. Rissel is an artist and I will never go anywhere else.</p>
+        <div class="testimonial-author">M.W., Georgetown</div>
+      </div>
+
+      <div class="testimonial-card fade-in fade-delay-1">
+        <span class="testimonial-big-quote" aria-hidden="true">"</span>
+        <p>I have thin hair and always thought extensions were not for me. After one appointment with Rissel, I finally have the thick, full hair I have always dreamed of. She truly listens.</p>
+        <div class="testimonial-author">T.J., Capitol Hill</div>
+      </div>
+
+      <div class="testimonial-card fade-in fade-delay-2">
+        <span class="testimonial-big-quote" aria-hidden="true">"</span>
+        <p>The energy in her suite is everything. Professional from start to finish but genuinely fun. My wefts look incredible and she walked me through every single step.</p>
+        <div class="testimonial-author">A.D., Dupont Circle</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALLERY ─────────────────────────────────── -->
+  <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+    <div class="gallery-header">
+      <div>
+        <div class="section-label">Gallery</div>
+        <h2 class="section-heading fade-in" id="gallery-heading">The Work <em>Speaks</em></h2>
+      </div>
+      <div class="fade-in">
+        <a href="https://www.instagram.com/Rissels_beautyg" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="font-size:0.72rem;">Follow on Instagram</a>
+      </div>
+    </div>
+
+    <div class="gallery-grid fade-in">
+      <!-- Replace gallery-item-inner with <img> tags once photos are ready -->
+      <div class="gallery-item">
+        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-inner"><p class="gallery-placeholder-text">Your work here</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA / BOOK ──────────────────────────────── -->
+  <section class="cta-section" id="book" aria-labelledby="cta-heading">
+    <div class="cta-inner">
+      <div class="section-label fade-in">Book Now</div>
+      <h2 class="section-heading fade-in" id="cta-heading">Ready for Your <em>Best Hair?</em></h2>
+      <p class="section-body fade-in">Schedule your consultation and let us design a look that is effortlessly, undeniably you.</p>
+      <div class="cta-ctas fade-in fade-delay-1">
+        <a href="tel:+15712760639" class="btn-primary">Call: (571) 276-0639</a>
+        <a href="mailto:risselbeautyg@gmail.com" class="btn-secondary">Email Us</a>
+      </div>
+      <p class="cta-address fade-in fade-delay-2">1629 Wisconsin Ave, Washington DC 20007</p>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ──────────────────────────────────── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">RISSEL</div>
+        <p class="footer-tagline">Georgetown's go-to for seamless K-tip and hand-tied weft hair extensions. Classic. Refined. Exclusively yours.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <a href="#services">Services</a>
+        <a href="#process">The Process</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#book">Book Now</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+15712760639">(571) 276-0639</a>
+        <a href="mailto:risselbeautyg@gmail.com">risselbeautyg@gmail.com</a>
+        <a href="https://maps.google.com/?q=1629+Wisconsin+Ave+Washington+DC+20007" target="_blank" rel="noopener noreferrer">1629 Wisconsin Ave<br>Washington, DC 20007</a>
+        <a href="https://www.instagram.com/Rissels_beautyg" target="_blank" rel="noopener noreferrer">@Rissels_beautyg</a>
+        <a href="https://www.facebook.com/share/1AVreZkk71/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Rissel. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/Rissels_beautyg" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/share/1AVreZkk71/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Nav scroll effect
+      var nav = document.getElementById('mainNav');
+      var progressBar = document.getElementById('progress-bar');
+
+      function onScroll() {
+        nav.classList.toggle('scrolled', window.scrollY > 60);
+        var docH = document.documentElement.scrollHeight - window.innerHeight;
+        var pct = docH > 0 ? (window.scrollY / docH) * 100 : 0;
+        progressBar.style.width = pct + '%';
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      // Mobile menu
+      var toggle = document.getElementById('navToggle');
+      var menu = document.getElementById('mobileMenu');
+      var closeBtn = document.getElementById('menuClose');
+
+      function openMenu() {
+        menu.classList.add('open');
+        toggle.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeMenu() {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      }
+
+      toggle.addEventListener('click', openMenu);
+      closeBtn.addEventListener('click', closeMenu);
+
+      // Close menu on nav link click
+      menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', closeMenu);
+      });
+
+      // Fade-in on scroll
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.fade-in').forEach(function (el) {
+        observer.observe(el);
+      });
+    })();
+  </script>
+
+</body>
+</html>

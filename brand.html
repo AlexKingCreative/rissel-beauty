@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Brand Guide | Rissel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;0,6..96,900;1,6..96,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #FDFAF8; --bg-rose: #FBF0F5; --champagne: #F5EDE4;
+      --blush: #F0D6E4; --rose-deep: #6A2341; --rose-rich: #B04070;
+      --rose-light: #E8A5BE; --gold: #C8976A; --text: #1A0810;
+      --text-muted: #876070; --border: rgba(106,35,65,0.10);
+      --font-display: 'Bodoni Moda', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+    }
+    body { background: var(--bg); color: var(--text); font-family: var(--font-body); font-size: 16px; line-height: 1.7; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 4rem 2rem; }
+    .page-header { margin-bottom: 4rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+    .page-header p { color: var(--text-muted); font-size: 0.85rem; margin-top: 0.5rem; }
+    h1 { font-family: var(--font-display); font-size: 3.5rem; font-weight: 900; color: var(--rose-deep); }
+    h2 { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--rose-deep); margin-bottom: 1.5rem; margin-top: 3rem; }
+    .section { margin-bottom: 4rem; padding-bottom: 4rem; border-bottom: 1px solid var(--border); }
+    .section:last-child { border-bottom: none; }
+    label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted); display: block; margin-bottom: 0.5rem; margin-top: 1.5rem; }
+
+    /* Colors */
+    .swatch-row { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; }
+    .swatch { border-radius: 4px; padding: 1.5rem 1.25rem 1rem; min-width: 140px; }
+    .swatch-color { width: 100%; height: 70px; border-radius: 3px; margin-bottom: 0.75rem; border: 1px solid rgba(0,0,0,0.06); }
+    .swatch-name { font-weight: 600; font-size: 0.82rem; color: var(--text); }
+    .swatch-hex { font-size: 0.75rem; color: var(--text-muted); font-family: monospace; }
+    .swatch-role { font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); margin-top: 0.25rem; }
+
+    /* Typography */
+    .type-sample { margin-bottom: 2rem; padding: 2rem; background: var(--bg-rose); border-radius: 4px; border: 1px solid var(--border); }
+    .type-meta { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1rem; }
+    .sample-h1 { font-family: var(--font-display); font-size: 4rem; font-weight: 900; color: var(--rose-deep); line-height: 1; }
+    .sample-h2 { font-family: var(--font-display); font-size: 2.5rem; font-weight: 700; color: var(--rose-deep); line-height: 1.1; margin-top: 1rem; }
+    .sample-h1i { font-family: var(--font-display); font-size: 4rem; font-weight: 400; font-style: italic; color: var(--rose-rich); line-height: 1; }
+    .sample-body { font-family: var(--font-body); font-size: 1rem; color: var(--text-muted); margin-top: 1rem; max-width: 60ch; }
+    .sample-caption { font-family: var(--font-body); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); margin-top: 1rem; }
+
+    /* Voice table */
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    th { background: var(--rose-deep); color: white; padding: 0.75rem 1rem; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; text-align: left; }
+    td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+    td:first-child { color: var(--rose-rich); font-weight: 500; }
+    td:last-child { color: var(--text-muted); }
+
+    /* Spacing */
+    .space-row { display: flex; gap: 1rem; align-items: flex-end; flex-wrap: wrap; margin-top: 1rem; }
+    .space-item { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+    .space-bar { background: var(--blush); border-radius: 2px; width: 60px; }
+    .space-label { font-size: 0.7rem; font-family: monospace; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="page-header">
+      <h1>Brand Guide</h1>
+      <p>Rissel - Georgetown, Washington DC &middot; This page is not secret, it is simply not linked from the site. Share freely with print shops, designers, or team members.</p>
+    </div>
+
+    <!-- Logo -->
+    <div class="section">
+      <h2>Logo</h2>
+      <p style="color:var(--text-muted);font-size:0.95rem;max-width:60ch;">The logo is typeset in Bodoni Moda, weight 900, uppercase. It should always appear in Deep Rose (#6A2341) on light backgrounds, or Blush (#F0D6E4) on dark backgrounds. Minimum display size: 28px height. Clearspace: 1x logo height on all sides.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:1.5rem;">
+        <div style="background:var(--bg-rose);border:1px solid var(--border);border-radius:4px;padding:3rem;display:flex;align-items:center;justify-content:center;">
+          <span style="font-family:var(--font-display);font-size:3.5rem;font-weight:900;letter-spacing:0.18em;color:var(--rose-deep);">RISSEL</span>
+        </div>
+        <div style="background:var(--rose-deep);border-radius:4px;padding:3rem;display:flex;align-items:center;justify-content:center;">
+          <span style="font-family:var(--font-display);font-size:3.5rem;font-weight:900;letter-spacing:0.18em;color:var(--blush);">RISSEL</span>
+        </div>
+      </div>
+      <label>Do Not Do This</label>
+      <p style="color:var(--text-muted);font-size:0.9rem;">Do not stretch, rotate, recolor, or add drop shadows to the logo. Do not place on a busy background without a clean backdrop.</p>
+    </div>
+
+    <!-- Colors -->
+    <div class="section">
+      <h2>Color Palette</h2>
+      <div class="swatch-row">
+        <div class="swatch">
+          <div class="swatch-color" style="background:#6A2341;"></div>
+          <div class="swatch-name">Deep Rose</div>
+          <div class="swatch-hex">#6A2341</div>
+          <div class="swatch-role">Primary / Buttons / Logo</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#B04070;"></div>
+          <div class="swatch-name">Rich Rose</div>
+          <div class="swatch-hex">#B04070</div>
+          <div class="swatch-role">Accent / Hover / Links</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#E8A5BE;"></div>
+          <div class="swatch-name">Rose Light</div>
+          <div class="swatch-hex">#E8A5BE</div>
+          <div class="swatch-role">Reverse text / Accents</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#F0D6E4;"></div>
+          <div class="swatch-name">Blush</div>
+          <div class="swatch-hex">#F0D6E4</div>
+          <div class="swatch-role">Backgrounds / Cards</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#F5EDE4;"></div>
+          <div class="swatch-name">Champagne</div>
+          <div class="swatch-hex">#F5EDE4</div>
+          <div class="swatch-role">Section backgrounds</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#FDFAF8;"></div>
+          <div class="swatch-name">Cream</div>
+          <div class="swatch-hex">#FDFAF8</div>
+          <div class="swatch-role">Page background</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#C8976A;"></div>
+          <div class="swatch-name">Gold</div>
+          <div class="swatch-hex">#C8976A</div>
+          <div class="swatch-role">Decorative accents</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#1A0810;"></div>
+          <div class="swatch-name">Ink</div>
+          <div class="swatch-hex">#1A0810</div>
+          <div class="swatch-role">Dark backgrounds / Text</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Typography -->
+    <div class="section">
+      <h2>Typography</h2>
+      <div class="type-sample">
+        <div class="type-meta">Bodoni Moda - Display font (Google Fonts)</div>
+        <div class="sample-h1">Extensions That</div>
+        <div class="sample-h1i">Move Like Yours.</div>
+        <div class="sample-h2">The Rissel Experience</div>
+      </div>
+      <div class="type-sample">
+        <div class="type-meta">Plus Jakarta Sans - Body font (Google Fonts)</div>
+        <div class="sample-body">K-tip and hand-tied weft installations for women who want hair that looks effortlessly, undeniably theirs. Georgetown suite. Certified installs.</div>
+        <div class="sample-caption">Georgetown, Washington DC &middot; Certified Stylist</div>
+      </div>
+      <label>Google Fonts Import</label>
+      <code style="display:block;background:var(--champagne);padding:1rem;border-radius:4px;font-size:0.8rem;color:var(--text-muted);word-break:break-all;">
+        https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;0,6..96,900;1,6..96,400;1,6..96,600&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap
+      </code>
+    </div>
+
+    <!-- Spacing -->
+    <div class="section">
+      <h2>Spacing Scale</h2>
+      <div class="space-row">
+        <div class="space-item"><div class="space-bar" style="height:8px;"></div><div class="space-label">xs: 0.5rem (8px)</div></div>
+        <div class="space-item"><div class="space-bar" style="height:16px;"></div><div class="space-label">sm: 1rem (16px)</div></div>
+        <div class="space-item"><div class="space-bar" style="height:32px;"></div><div class="space-label">md: 2rem (32px)</div></div>
+        <div class="space-item"><div class="space-bar" style="height:64px;"></div><div class="space-label">lg: 4rem (64px)</div></div>
+        <div class="space-item"><div class="space-bar" style="height:96px;"></div><div class="space-label">xl: 8rem (128px)</div></div>
+      </div>
+    </div>
+
+    <!-- Voice -->
+    <div class="section">
+      <h2>Tone of Voice</h2>
+      <p style="color:var(--text-muted);font-size:0.95rem;max-width:60ch;margin-bottom:1rem;">Rissel's brand voice is warm, confident, and effortlessly elevated. Professional without being stiff. Glam without being inaccessible. Speak directly to the client's desire to feel beautiful and like themselves - just better.</p>
+      <table>
+        <thead>
+          <tr><th>On-Brand</th><th>Off-Brand</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>"Extensions that move like yours."</td><td>"Premium quality hair extensions available."</td></tr>
+          <tr><td>"Georgetown's go-to for seamless installs."</td><td>"We offer professional extension services."</td></tr>
+          <tr><td>"Hair that looks effortlessly, undeniably you."</td><td>"Natural-looking results guaranteed."</td></tr>
+          <tr><td>"Your long-term partner in great hair."</td><td>"Come back for maintenance appointments."</td></tr>
+          <tr><td>"Good vibes only. From first consult to final reveal."</td><td>"Our stylists are highly trained professionals."</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

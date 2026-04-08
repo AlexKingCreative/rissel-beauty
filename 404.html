@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | Rissel</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;0,6..96,900;1,6..96,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #FDFAF8; --rose-deep: #6A2341; --rose-rich: #B04070;
+      --blush: #F0D6E4; --text-muted: #876070;
+      --font-display: 'Bodoni Moda', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+    }
+    body {
+      background: var(--bg); color: var(--rose-deep);
+      font-family: var(--font-body); min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 2rem;
+    }
+    .big-num {
+      font-family: var(--font-display); font-size: clamp(8rem, 20vw, 18rem);
+      font-weight: 900; line-height: 1; color: var(--blush); margin-bottom: 1rem;
+    }
+    h1 { font-family: var(--font-display); font-size: clamp(1.5rem, 4vw, 3rem); font-weight: 700; margin-bottom: 1rem; }
+    p { color: var(--text-muted); font-size: 1rem; max-width: 42ch; margin: 0 auto 2.5rem; line-height: 1.7; }
+    a {
+      display: inline-block; background: var(--rose-deep); color: white;
+      padding: 0.9rem 2rem; font-size: 0.77rem; font-weight: 600;
+      letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none;
+      border-radius: 2px; transition: background 0.25s;
+    }
+    a:hover { background: var(--rose-rich); }
+    nav { position: fixed; top: 0; left: 0; right: 0; padding: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    .nav-logo { font-family: var(--font-display); font-size: 1.5rem; font-weight: 900; letter-spacing: 0.18em; color: var(--rose-deep); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="/" class="nav-logo">Rissel</a>
+  </nav>
+  <div class="big-num">404</div>
+  <h1>Page Not Found</h1>
+  <p>That page does not seem to exist. Let us get you back to the good stuff.</p>
+  <a href="/">Back to Home</a>
+</body>
+</html>

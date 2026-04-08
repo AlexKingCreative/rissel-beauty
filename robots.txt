@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /brand
+Sitemap: https://risselbeauty.com/sitemap.xml
