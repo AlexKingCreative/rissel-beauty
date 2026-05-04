@@ -1,3 +1,7 @@
 .DS_Store
 *.log
 .vercel
+.wrangler/
+.claude/
+.superpowers/
+node_modules/
